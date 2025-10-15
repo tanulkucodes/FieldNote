@@ -1,0 +1,13 @@
+import 'package:fieldnote/core/utils/result.dart';
+import 'package:fieldnote/domain/entities/task.dart';
+import 'package:fieldnote/domain/repositories/task_repository.dart';
+
+class CreateTask {
+  final TaskRepository repository;
+
+  CreateTask(this.repository);
+
+  Future<Result<void>> call(Task task) async {
+    return await repository.createTask(task);
+  }
+}

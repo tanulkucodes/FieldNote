@@ -1,0 +1,84 @@
+{
+  "@@locale": "ja",
+  "appTitle": "FieldNote",
+  "@appTitle": {
+    "description": "アプリケーション名"
+  },
+  "appSubtitle": "思考せずに計画する生産性アシスタント",
+  "@appSubtitle": {
+    "description": "アプリケーションのサブタイトル"
+  },
+  
+  "dashboard": "ダッシュボード",
+  "tasks": "タスク",
+  "schedule": "スケジュール",
+  "insights": "インサイト",
+  "aiAssistant": "AIアシスタント",
+  "focusMode": "集中モード",
+  
+  "completedToday": "今日完了",
+  "planned": "計画済み",
+  "focusScore": "集中スコア",
+  "focusDuration": "集中時間",
+  "focusSessions": "集中セッション",
+  
+  "addTask": "タスクを追加",
+  "quickAdd": "クイック追加",
+  "quickAddHint": "例：明日10:00 顧客デモ 60分 #営業",
+  
+  "dailyInsights": "今日のインサイト",
+  "weeklyTrend": "週間トレンド",
+  "todayPerformance": "今日のパフォーマンス",
+  "productiveTimeWindows": "生産的な時間帯",
+  
+  "duration": "期間",
+  "deadline": "締切",
+  "tags": "タグ",
+  "priority": "優先度",
+  "project": "プロジェクト",
+  
+  "high": "高",
+  "medium": "中",
+  "low": "低",
+  
+  "inbox": "受信箱",
+  "scheduled": "スケジュール済み",
+  "completed": "完了",
+  "archived": "アーカイブ",
+  
+  "unscheduledTasks": "未スケジュールのタスク",
+  "planWeek": "週を計画",
+  "weeklyCalendar": "週間カレンダー",
+  
+  "startFocus": "開始",
+  "pauseFocus": "一時停止",
+  "stopFocus": "停止",
+  "focusNotification": "通知は消音され、深い作業のためにタイマーが開始されます",
+  
+  "chatPlaceholder": "質問またはヘルプを求める...",
+  "chatWelcome": "こんにちは！生産性アシスタントです。タスクの計画、習慣の分析、より生産的な作業をお手伝いします。何をしたいですか？",
+  
+  "login": "ログイン",
+  "register": "登録",
+  "email": "メールアドレス",
+  "password": "パスワード",
+  "forgotPassword": "パスワードをお忘れですか？",
+  
+  "save": "保存",
+  "cancel": "キャンセル",
+  "delete": "削除",
+  "edit": "編集",
+  "close": "閉じる",
+  
+  "errorGeneric": "エラーが発生しました",
+  "errorNetwork": "ネットワークエラー",
+  "errorAuth": "認証エラー",
+  
+  "monday": "月",
+  "tuesday": "火",
+  "wednesday": "水",
+  "thursday": "木",
+  "friday": "金",
+  "saturday": "土",
+  "sunday": "日"
+}
